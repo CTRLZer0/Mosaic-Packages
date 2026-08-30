@@ -1,0 +1,23 @@
+schema=1
+id=org.mosaic.runtime.posix-tools
+name=POSIX Tools
+summary=Portable awk, find, sed, checksums and common command-line utilities for scripts and installers.
+kind=tool
+category=utility
+audience=all
+channel=stable
+version=0.8.14.20260426
+provider_abi=1
+minimum_mosaic_abi=1
+bootstrap=true
+auto_update=true
+depends=
+commands=awk,cksum,cut,find,flock,fold,grep,head,kill,md5sum,sed,sha1sum,sha256sum,sleep,sort,tail,tar,tee,timeout,tr,uniq,wc,xargs
+[[artifact]]
+platform=ios
+arch=arm64
+url=https://github.com/CTRLZer0/Mosaic-Packages/releases/download/runtime-catalog/posix-tools-0.8.14.20260426-ios-arm64.zip
+sha256=ffc655aa5825b1708ff917a9bf2f4fd62faf1a1567b06e7ede55801fc101dc9e
+entry=lib/GenericDarwinCLIProvider.dylib
+symbol=mosaic_runtime_provider_v1
+size=3741484

@@ -1,0 +1,4 @@
+catalog_schema=1
+manifest=https://github.com/CTRLZer0/Mosaic-Packages/releases/download/runtime-catalog/curl.manifest
+manifest=https://github.com/CTRLZer0/Mosaic-Packages/releases/download/runtime-catalog/posix-tools.manifest
+manifest=https://github.com/CTRLZer0/Mosaic-Packages/releases/download/runtime-catalog/posix-shell.manifest
